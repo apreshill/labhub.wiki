@@ -1,10 +1,10 @@
 Welcome to the labhub wiki!
 
-# Topics
-- Confused about why people keep saying ADOS like it's a real word? Read through [CSLU Acronyms](./CSLU acronyms).
-- About to buy your own office supplies? Don't!! Check out [Office Stuff](./Office stuff).
-- Experiencing caffeine withdrawal? Go immediately to [Food and Coffee](./Food and coffee).
-- Don't know how you got here/how to get home/where anything is? Look at [Transportation and Parking](./Transportation and Parking).
+# Getting started
+- Confused about why people keep saying ADOS like it's a real word? Read through [our acronyms and jargon list](./04-CSLU-acronyms).
+- About to buy your own office supplies? Don't!! Check out [Office Stuff](./06-office-stuff).
+- Experiencing caffeine withdrawal? Go immediately to [Food and Coffee](./05-food-and-coffee).
+- Don't know how you got here/how to get home/where anything is? Look at [Transportation and Parking](./07-transportation-and-parking).
 
 
 ---
