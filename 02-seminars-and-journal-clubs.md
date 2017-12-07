@@ -1,4 +1,4 @@
-All graduate students, research staff, and volunteers are invited to attend:
+All lab members are invited to attend:
 
 1. [OHSU's monthly Autism Seminar Series](https://www.ohsu.edu/xd/research/about/calendar.cfm#/?i=1); email Eric Fombonne to be added to the mailing list
 
