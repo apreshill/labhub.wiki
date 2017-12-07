@@ -1,6 +1,6 @@
 Welcome to the labhub wiki! This is our place to share institutional knowledge about our lab, CSLU, and OHSU. The goal of this wiki is to collect all the tips, tricks, and good-to-know-s to make your fellow lab member's day a little bit easier :smiley:, without providing overwhelming details 😩. 
 
-This is a work in progress!  Feel free to contribute and add to the knowledge base, but right now there may be a lot of drastic changes as everything gets set up. Throw redlinks around, it'll be fun! Use the links to get started :thumbsup:
+This is a work in progress!  Feel free to contribute and add to the knowledge base, but right now there may be a lot of drastic changes as everything gets set up. Throw redlinks around, it'll be fun! Use the links on the right to get started :thumbsup:
 
 # Getting started
 - Confused about why people keep saying ADOS like it's a real word? Read through [our acronyms and jargon list](./04-CSLU-acronyms).
