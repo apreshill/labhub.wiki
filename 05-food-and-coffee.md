@@ -1,4 +1,4 @@
-OHSU has a [formal page on this] (http://www.ohsu.edu/xd/about/services/food-and-nutrition/where-to-eat/).
+OHSU has a [formal page on this](http://www.ohsu.edu/xd/about/services/food-and-nutrition/where-to-eat/).
 
 # Food (may also sell coffee)
 
