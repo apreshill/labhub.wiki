@@ -1,4 +1,4 @@
-[Pat Dickerson](mailto:dickersp@ohsu.edu) is your resource for office needs!
+Pat D. is your resource for office needs!
 
 # Office Supplies
 
