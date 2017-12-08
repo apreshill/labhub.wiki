@@ -10,28 +10,3 @@ This is a work in progress!  Feel free to contribute and add to the knowledge ba
    - Don't know how you got here/how to get home/where anything is? Look at [Transportation and Parking](./07-transportation-and-parking).
 
 
----
-
-# Introduction
-
-
-
-
-
-# Transcription
-
-* [Transcription Overview](transcription)
-* [Formatting and Uploading](transcription/formatting-uploading)
-* [ELAN Tips and Tricks](transcription/elan)
-* [Activity Details] (transcription/activities)
-* [ADOS overview](transcription/ados)
-* [Transcription Guidelines] (transcription/guidelines)
-* [UW Specific Information] (transcription/uw)
-* [ADHD Specific Information] (transcription/adhd)
-* [ERPA Specific Information] (transcription/erpa)
-* [Getting Audio from audio2] (transcription/audio2)
-* [More about the TextGrid file format] (transcription/textgrids)
-* [Cool (and relevant) bash tricks](transcription/bash)
-* [Audio cleaning](transcription/cleaning)
-* Transcriptions are tracked via the [Airtable Transcript Tracker](https://airtable.com).  Here's some info about [what to put there](transcription/tracking).
-
